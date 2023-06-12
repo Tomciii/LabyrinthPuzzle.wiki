@@ -12,3 +12,4 @@ App settings can be changed here.
 # Labyrinth Tile Screen
 A labyrinth tile
 # Puzzle Screen
+Through the labyrinth tile you navigate to a puzzle screen. Here you have to solve said puzzle to unlock another labyrinth tile.
