@@ -11,7 +11,7 @@ This is the entry point for the user. The user can choose between following butt
 Here you can view the whole labyrinth and see the unlocked tiles. You can click on a tile to directly navigate to it.
 # Settings Screen
 App settings can be changed here.
-# How To
+# How To Screen
 How to play the game
 # Labyrinth Tile Screen
 A labyrinth tile
