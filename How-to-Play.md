@@ -11,7 +11,7 @@ You start at the Home Screen. Here you will be able to choose to:
 By clicking on the Start button, you will start at the first labyrinth screen. Here you will be prompted to solve your first puzzle.
 
 # Puzzles
-In order to solve a path to the next labyrinth tile, you have to solve a puzzle. There are 2 types of puzzles implemented currently. Once you have solved a puzzle, you can click "solve puzzle" to go back to the labyrinth tile screen.
+In order to solve a path to the next labyrinth tile, you have to solve a puzzle. There are 2 types of puzzles implemented currently. Once you have solved a puzzle, you can click "solve puzzle" to go back to the labyrinth tile screen. Instead of seeing a "Solve Puzzle" button, you now will see a "Go to next tile" button.
 
 ## Eight Tiles
 You have to solve the puzzle so that the order of digits equals: 0 1 2 3 4 5 6 7 8
