@@ -1,4 +1,4 @@
-Here is a List of definitions for words in our project:
+Here is a list of definitions for words in our project:
 
 # Labyrinth
 We want to create a labyrinth app game. The user can traverse the labyrinth and reach the end of the labyrinth.
