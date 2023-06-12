@@ -1,5 +1,5 @@
 # Labyrinth
-We want to create a labyrinth app game. The user can traverse the labyrinth and reach the end of the labyrinth.
+We want to create a labyrinth app game. The user can traverse the labyrinth and reach the end of the labyrinth. You have finished the game when you have reached the end of the labyrinth.
 # Labyrinth Tile
 The labyrinth is based on a 5x7 grid. One cell of this grid is a labyrinth tile. You start at the first labyrinth tile and have to unlock the next labyrinth tile to reach the end.
 # Puzzle
