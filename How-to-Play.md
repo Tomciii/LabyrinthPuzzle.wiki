@@ -2,7 +2,6 @@ Welcome to our labyrinth game! You can traverse the labyrinth and reach the end 
 
 ***
 
-# Start
 You start at the Home Screen. Here you will be able to choose to:
 * Start the game
 * Go to the View Labyrinth Screen
