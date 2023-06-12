@@ -2,8 +2,8 @@ Here is a list of definitions for words in our project:
 
 # Labyrinth
 We want to create a labyrinth app game. The user can traverse the labyrinth and reach the end of the labyrinth.
-# LabyrinthTile
-It is a labyrinth tile based game. You start at the first labyrinth tile, and have to unlock the next labyrinth tile to reach the end.
+# Labyrinth Tile
+The labyrinth is based on a 5x7 grid. One cell of this grid is a labyrinth tile. You start at the first labyrinth tile and have to unlock the next labyrinth tile to reach the end.
 # Puzzle
 Within a labyrinth tile, there can be a multiple of puzzles that you have to solve in order to unlock the path to the next labyrinth tile.
 ## PuzzleArchetype
