@@ -5,7 +5,6 @@ This is the entry point for the user. The user can choose between following butt
 * Start Labyrinth
 * View Labrinth
 * Settings
-* 
 # View Labyrinth Screen
 Here you can view the whole labyrinth and see the unlocked tiles. You can click on a tile to directly navigate to it.
 # Settings Screen
