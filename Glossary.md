@@ -1,7 +1,7 @@
 # Labyrinth
 We want to create a labyrinth app game. The user can traverse the labyrinth and reach the end of the labyrinth. You have finished the game when you have reached the end of the labyrinth.
 # Labyrinth Tile
-The labyrinth is based on a 5x7 grid. One cell of this grid is a labyrinth tile. You start at the first labyrinth tile and have to unlock the next labyrinth tile to reach the end.
+The labyrinth is based on a 5x7 grid. One cell of this grid is a labyrinth tile. You start at the first labyrinth tile and have to unlock the next labyrinth tile to reach the end. A labyrinth tile takes up a whole screen.
 # Puzzle
 Within a labyrinth tile, there can be a multiple of puzzles (up to 3) that you have to solve in order to unlock the path to the next labyrinth tile.
 ## Puzzle Archetype
