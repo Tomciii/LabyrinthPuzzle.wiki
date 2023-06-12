@@ -2,7 +2,7 @@ Within the game there will be different types of screens
 
 # Home Screen
 This is the entry point for the user. The user can choose between following buttons:
-* Start
+* Start: Leads you to the first labyrinth tile
 * How To
 * View Labrinth
 * Settings
