@@ -5,7 +5,7 @@ The labyrinth is based on a 5x7 grid. One cell of this grid is a labyrinth tile.
 # Puzzle
 Within a labyrinth tile, there can be a multiple of puzzles (up to 3) that you have to solve in order to unlock the path to the next labyrinth tile.
 ## Puzzle Archetype
-There are multiple types of implemented puzzles. All puzzles in a labyrinth tile share the same puzzle archetype.
+There are currently 2 types of puzzles. All puzzles in a labyrinth tile share the same puzzle archetype.
 ### Eight Tiles
 You have to solve the puzzle so that the order of digits equals:
 0 1 2
