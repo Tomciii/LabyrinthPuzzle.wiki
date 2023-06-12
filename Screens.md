@@ -1,7 +1,15 @@
 Within the game there will be different types of screens
 
 # Home Screen
+This is the entry point for the user. The user can choose between following buttons:
+* Start Labyrinth
+* View Labrinth
+* Settings
+* 
 # View Labyrinth Screen
+Here you can view the whole labyrinth and see the unlocked tiles. You can click on a tile to directly navigate to it.
 # Settings Screen
+App settings can be changed here.
 # Labyrinth Tile Screen
+A labyrinth tile
 # Puzzle Screen
