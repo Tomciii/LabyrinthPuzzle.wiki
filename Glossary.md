@@ -9,6 +9,10 @@ Within a labyrinth tile, there can be a multiple of puzzles (up to 3) that you h
 ## Puzzle Archetype
 There are multiple types of implemented puzzles. All puzzles in a labyrinth tile share the same puzzle archetype.
 ### Eight Tiles
-You have to solve the puzzle so that the order of numbers equals 0,1,2,3,4,5,6,7,8
+You have to solve the puzzle so that the order of digits equals:
+0 1 2
+3 4 5
+6 7 8
+
 ### Memory
 You have to find the matching digits to solve the puzzle
