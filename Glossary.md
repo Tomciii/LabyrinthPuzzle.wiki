@@ -1,7 +1,7 @@
 * Glossary
 
 Definition for words in our project:
-* Labyrinth
+# => Labyrinth
 * LabyrinthTile
 * Puzzle
 * PuzzleArchetype
