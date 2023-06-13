@@ -18,6 +18,8 @@ Within a labyrinth tile, there is a back button to go back to the previous labyr
 In order to solve a path to the next labyrinth tile, you have to solve a puzzle. There are 2 types of puzzles implemented currently. Once you have solved a puzzle, you can click "solve puzzle" to go back to the labyrinth tile screen. Instead of seeing a "Solve Puzzle" button, you now will see a "Go to next tile" button.
 
 ## Eight Tiles
+The 8 tiles puzzle consists of eight numbered, movable tiles set in a 3x3 frame. One cell of the frame is always empty thus making it possible to move an adjacent numbered tile into the empty cell.
+
 You have to solve the puzzle so that the order of digits equals: 0 1 2 3 4 5 6 7 8
 
 ## Memory
